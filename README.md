@@ -10,3 +10,4 @@ study
 itc 
 This is version 
 Learning Git and GitHub step by step.
+This change was made directly on GitHub.
